@@ -33,10 +33,15 @@ Most of the time we lose our receipts due to which we will not be able to track 
      * Yearly Expenses
      * Merchants
 
-
-### YOUTUBE LINK:
-
 ### REFERENCES:
+* https://cloud.google.com/vision/docs/ocr 
+* https://ionicframework.com/docs/native/ 
+* https://console.firebase.google.com/u/0/ 
+* https://keras.io/ 
+* https://keras.io/layers/recurrent/ 
+
+ 
+
 
 
 
